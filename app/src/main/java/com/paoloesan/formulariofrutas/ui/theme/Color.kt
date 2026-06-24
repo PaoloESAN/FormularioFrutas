@@ -2,6 +2,11 @@ package com.paoloesan.formulariofrutas.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
+val StrawberryRed = Color(0xFFFF2D55)
+val StrawberryPink = Color(0xFFFFE0E5)
+val LeafGreen = Color(0xFF4CAF50)
+val DarkStrawberry = Color(0xFFC01C40)
+
 val Purple80 = Color(0xFFD0BCFF)
 val PurpleGrey80 = Color(0xFFCCC2DC)
 val Pink80 = Color(0xFFEFB8C8)
