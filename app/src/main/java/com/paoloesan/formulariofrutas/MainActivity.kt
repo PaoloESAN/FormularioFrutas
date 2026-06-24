@@ -76,7 +76,7 @@ fun FruitApp(viewModel: FruitViewModel = viewModel()) {
             CenterAlignedTopAppBar(
                 title = { 
                     Text(
-                        "FRUTIFORMULARIO",
+                        "FRUTIFORM",
                         fontWeight = FontWeight.Bold,
                         letterSpacing = 2.sp
                     ) 
